@@ -1,0 +1,17 @@
+// resource.h에 추가할 정의
+// Visual Studio 리소스 에디터가 자동으로 생성하지만, 
+// 수동으로 추가해야 하는 경우를 위한 참조
+
+// Picture Control ID - OpenGL 렌더링 영역
+#define IDC_PICTURE_OPENGL    1001
+
+// 버튼 ID
+#define IDC_BUTTON_LOAD_ODBP   1002
+
+// 사용 방법:
+// 1. Visual Studio에서 Resource View 열기
+// 2. Dialog 리소스 (IDD_MY3DLOGICVIEWER_DIALOG) 더블클릭
+// 3. Toolbox에서 Picture Control 추가
+// 4. Picture Control 우클릭 -> Properties
+// 5. ID를 IDC_PICTURE_OPENGL로 변경
+// 6. resource.h 파일이 자동으로 업데이트됨
